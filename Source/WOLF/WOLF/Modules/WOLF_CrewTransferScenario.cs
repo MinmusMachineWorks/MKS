@@ -31,6 +31,7 @@ namespace WOLF
         private readonly Dictionary<string, WarningMetadata> _activeWarnings
             = new Dictionary<string, WarningMetadata>();
         private double _nextLazyUpdate;
+        private readonly WindowClickBlock _clickBlock = new WindowClickBlock("WOLF_CrewTransferWindow");
         private readonly Dictionary<string, PassengerMetadata> _passengers
             = new Dictionary<string, PassengerMetadata>();
         private ICrewRoute _selectedFlight;
@@ -811,6 +812,7 @@ namespace WOLF
             Justification = "Because MonoBehaviour")]
         private void OnDestroy()
         {
+            _clickBlock.Release();
             _window.Reset();
             if (_toolbarButton != null)
             {
@@ -866,6 +868,7 @@ namespace WOLF
             Justification = "Because MonoBehaviour")]
         private void Update()
         {
+            _clickBlock.Update(_window == null ? null : _window.RectTransform);
             if (Planetarium.GetUniversalTime() >= _nextLazyUpdate)
             {
                 LazyUpdate();
