@@ -210,8 +210,8 @@ namespace KolonyTools
                 GUILayout.BeginHorizontal();
                 GUILayout.Label(String.Format("<color=#FFFFFF>{0}</color>", body.bodyName), _labelStyle, GUILayout.Width(135));
                 GUILayout.Label(String.Format("<color=#FFD900>{0:n3}% ({1})</color>", geo * 100d, geoBoost), _labelStyle, GUILayout.Width(120));
-                GUILayout.Label(String.Format("<color=#FFD900>{0:n3}% ({1})</color>", bot * 100d, kolBoost), _labelStyle, GUILayout.Width(120));
-                GUILayout.Label(String.Format("<color=#FFD900>{0:n3}% ({1})</color>", kol * 100d, botBoost), _labelStyle, GUILayout.Width(120));
+                GUILayout.Label(String.Format("<color=#FFD900>{0:n3}% ({1})</color>", bot * 100d, botBoost), _labelStyle, GUILayout.Width(120));
+                GUILayout.Label(String.Format("<color=#FFD900>{0:n3}% ({1})</color>", kol * 100d, kolBoost), _labelStyle, GUILayout.Width(120));
                 GUILayout.EndHorizontal();
             }
 
