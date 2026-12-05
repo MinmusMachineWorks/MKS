@@ -5,6 +5,10 @@
 > official `UKS` package. Releases are built by `.github/workflows/release.yml` from
 > `v*.*.*` tags. CKAN metadata lives in `ckan/metadata.json`.
 >
+> **Community Tech Tree.** `WOLF_CTT.cfg` also puts the Kontainers, connector and terminals on advLogistics with the
+> depot and transporter, and `MKS_CTT.cfg` moves the Tundra parts and processors its upstream entries miss
+> (Pioneer 3.75, ISM, LightGlobe, material processors) next to the rest of their line.
+>
 > **Building.** The projects use [KSPBuildTools](https://github.com/KSPModdingLibs/KSPBuildTools) and
 > build with `dotnet build Source/MKS.sln`. `KolonyTools.dll` lands in
 > `FOR_RELEASE/GameData/UmbraSpaceIndustries/MKS/`, and `USI_WOLF.dll` and `WOLFUI.dll` in `.../WOLF/`.
